@@ -1,0 +1,47 @@
+.datagrid table {
+    border-collapse: collapse;
+    width: 250px;
+    border: 2px solid black;
+    font-family: "Times New Roman", Times, serif;
+}
+
+.datagrid table td, .datagrid table th {
+    padding: 3px;
+    border: 1px dotted #888;
+}
+
+.datagrid table .month-header th {
+    background-color: rgb(170, 170, 200);
+    color: black;
+    font-size: 14px;
+    padding: 5px;
+    font-weight: bold;
+    border-bottom: 1px solid black;
+}
+
+.datagrid table .day-header th {
+    color: rgb(200, 190, 240);
+    background-color: rgb(35, 37, 70);
+    font-size: 12px;
+    font-weight: bold;
+    border: 1px dotted rgb(200, 190, 240);
+}
+
+/* Weekends: zondag (eerste kolom) en zaterdag (laatste kolom) */
+.datagrid table tbody tr td:first-child,
+.datagrid table tbody tr td:last-child {
+    background-color: rgb(255, 220, 220);
+}
+
+/* Feestdagen */
+.datagrid table tbody tr td.feestdag {
+    background-color: rgb(250, 120, 120);
+    color: black;
+}
+
+/* Vorige/volgende maand: staat onderaan met dezelfde specificiteit,
+   waardoor zowel weekend (30) als feestdag (1) netjes grijs worden */
+.datagrid table tbody tr td.volgende {
+    background-color: rgb(200, 200, 200);
+    color: rgb(140, 140, 140);
+}

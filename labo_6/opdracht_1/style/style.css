@@ -1,0 +1,9 @@
+li {
+    display: inline-block;
+    width: 150px;
+
+    > a {
+        color: red;
+
+    }
+}
