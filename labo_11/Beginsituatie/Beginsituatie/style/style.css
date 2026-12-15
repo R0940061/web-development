@@ -1,0 +1,70 @@
+/* Grid-container (groot scherm >= 760px): 3x3 matrix, middelste kolom 2x zo breed */
+body > div {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 15px;
+}
+
+/* items */
+div div {
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 3em;
+}
+
+/* specific item styles */
+.item-1 {
+    background-color: #b03532;
+}
+.item-2 {
+    background-color: #33a8a5;
+}
+.item-3 {
+    background-color: #30997a;
+}
+.item-4 {
+    background-color: #6a478f;
+}
+.item-5 {
+    background-color: #da6f2b;
+}
+.item-6 {
+    background-color: #3d8bb1;
+}
+.item-7 {
+    background-color: #e03f3f;
+}
+.item-8 {
+    background-color: #59a627;
+}
+.item-9 {
+    background-color: #4464a1;
+}
+
+/* Klein scherm (< 760px) */
+@media screen and (max-width: 759px) {
+    body > div {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* Blokken 1 en 6 verbergen */
+    .item-1, .item-6 {
+        display: none;
+    }
+
+    /* Rij 1: 9 en 2 */
+    .item-9 { grid-area: 1 / 1; }
+    .item-2 { grid-area: 1 / 2; }
+
+    /* Rij 2: 4 en 5 */
+    .item-4 { grid-area: 2 / 1; }
+    .item-5 { grid-area: 2 / 2; }
+
+    /* Rij 3: 7 en 8 */
+    .item-7 { grid-area: 3 / 1; }
+    .item-8 { grid-area: 3 / 2; }
+
+    /* Rij 4: 3 over beide kolommen */
+    .item-3 { grid-area: 4 / 1 / 5 / 3; }
+}

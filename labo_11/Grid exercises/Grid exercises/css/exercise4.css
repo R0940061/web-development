@@ -1,0 +1,31 @@
+/* Standaard (< 700px): 3x3 grid */
+.container {
+    background-color: cornflowerblue;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+
+.container .block {
+    margin: 20px;
+    padding: 20px;
+    background-color: white;
+}
+
+/* Groot scherm (>= 700px): 5x5 kruis */
+@media screen and (min-width: 700px) {
+    .container {
+        grid-template-columns: repeat(5, 1fr);
+        grid-template-rows: repeat(5, 1fr);
+    }
+
+    .block1 { grid-area: 1 / 1; }
+    .block2 { grid-area: 1 / 5; }
+    .block3 { grid-area: 2 / 2; }
+    .block4 { grid-area: 2 / 4; }
+    .block5 { grid-area: 3 / 3; }
+    .block6 { grid-area: 4 / 2; }
+    .block7 { grid-area: 4 / 4; }
+    .block8 { grid-area: 5 / 1; }
+    .block9 { grid-area: 5 / 5; }
+}

@@ -1,0 +1,54 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, auto);
+    gap: 5px; /* Zorgt voor witruimte tussen de blokken zonder margin te gebruiken */
+}
+
+.container .block {
+    padding: 20px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+.block1 {
+    grid-column: 1 / 4;
+    background-color: #b52b65;
+}
+
+.block2 {
+    grid-row: 2 / 4;
+    background-color: #6c6a9c;
+}
+
+.block3 {
+    grid-area: 2 / 2;
+    background-color: #6a82b8;
+}
+
+.block4 {
+    grid-area: 2 / 3;
+    background-color: #98ccd3;
+}
+
+.block5 {
+    grid-area: 3 / 2 / 4 / 4;
+    background-color: #c38fd6;
+}
+
+.block6 {
+    grid-area: 4 / 1 / 5 / 3;
+    background-color: #b52b65;
+}
+
+.block7 {
+    grid-area: 4 / 3;
+    background-color: #6c6a9c;
+}
+
+.block8 {
+    grid-area: 5 / 1 / 6 / 4;
+    background-color: #6a82b8;
+}
